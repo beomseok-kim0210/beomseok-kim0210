@@ -1,98 +1,64 @@
-<div align="center">
+# 김범석 · AI Product Engineer
 
-# 🤖 AI Product Builder · 김범석
+현장의 요구를 AI 에이전트와 웹 서비스로 만들고, 배포한 뒤 실제로 돌아가는지까지 확인합니다.
 
-**“사람은 기술을 기억하지 않습니다. 경험을 기억합니다.”**
+**[포트폴리오](https://beomseok-portfolio.vercel.app)** · [이메일](mailto:yongt102028@gmail.com)
 
-멀티 에이전트, 생성형 AI, 실시간 인터페이스를
-**사용자가 체감하는 제품 경험**으로 연결하는 AI 개발자입니다.
+## 대표 프로젝트
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://beomseok-portfolio.vercel.app)
-[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/Home-37c8c96517988158aaf8f07a40dff2f4)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yongt102028@gmail.com)
+<a href="https://beomseok-portfolio.vercel.app/projects/korail"><img src="https://beomseok-portfolio.vercel.app/images/korail/pantograph-66s.jpg" width="190" align="right" alt="에이전트가 완성한 안전교육 영상의 한 장면"></a>
 
-</div>
+### [무사고잉 · 사고보고서로 안전교육 영상을 만드는 에이전트](https://beomseok-portfolio.vercel.app/projects/korail)
 
----
+**코레일 「청년과 철도를 잇다」 최우수상** · 4인 팀 팀장 · 2026.10–12
 
-## 🧠 어떻게 일하는가
+사고보고서 한 쪽을 넣으면 대본, 그림, 음성, 촬영, 검사, 합성을 거쳐 1분 안팎의 영상이 나옵니다. 저는 에이전트 전체와 서버 배포를 맡았습니다.
 
-> “AI를 쓰는 개발자”가 아니라
-> **“AI와 함께 사고하며 더 나은 결정을 내리는 개발자”**를 지향합니다.
+- 배포한 서버에서 보고서 4종으로 **영상 6편을 사람 손 없이 완성** (유료 실행 9번 중 6번)
+- 편당 평균 **3.77달러, 39.7분**
+- 검사에서 떨어진 컷은 같은 지시를 반복하지 않고 지시문, 끝 장면, 구도 중 하나를 바꿔 다시 촬영
+- 한계: 보고서 한 쪽, 사고 한 건만 읽습니다. 최종 발표에서 시연했고 현장에 도입된 단계는 아닙니다.
 
-- 문제 구조를 먼저 정의한 뒤 기술을 선택합니다.
-- 기술적으로 가능하더라도 사용자 경험 기준에 맞지 않으면 과감히 제외합니다.
-- 실험 → 검증 → 적용 판단을 반복합니다.
-- 생성형 AI를 기능이 아니라 개발 전 과정의 파트너로 활용합니다.
+`Python` `LangGraph` `Spring Boot` `React` `Docker Compose` `AWS Lightsail` `GitHub Actions`
 
----
+**[66초 결과 영상 보기](https://beomseok-portfolio.vercel.app/projects/korail)**
 
-## 🛠 기술 스택
+<br clear="right">
 
-**AI / ML**
-![Multi-Agent](https://img.shields.io/badge/Multi--Agent_Orchestration-6E56CF?logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-34D399?logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-60A5FA?logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-F59E0B?logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+### [Digital Docent · 포트폴리오를 설명하는 AI 도슨트](https://beomseok-portfolio.vercel.app/projects/ai-docent)
 
-**Product / Web**
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?logo=framer&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
+개인 · 2026.10–운영 중 · [코드](https://github.com/beomseok-kim0210/digital-docent)
 
-**Backend & Infra**
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+방문자의 질문에 근거 문서를 찾아 3D 캐릭터가 말로 답합니다. 같은 질문 102개로 비교해, 정답 문서가 상위 3개 안에 든 비율이 키워드 검색 77.5%에서 임베딩을 더한 검색 90.2%로 오른 것을 확인했습니다.
 
----
+`Next.js` `TypeScript` `RAG` `Three.js`
 
-## 📌 대표 프로젝트
+### [크라임씬 · AI 용의자를 심문하는 추리 게임](https://beomseok-portfolio.vercel.app/projects/crime-scene)
 
-> 자세한 케이스 스터디는 [포트폴리오](https://beomseok-portfolio.vercel.app)에서 인터랙션과 함께 볼 수 있습니다.
+개인 · 2026.07–개발 중
 
-### 🤖 [Claw Dev — 멀티 에이전트 오케스트레이션 워크스페이스](https://beomseok-portfolio.vercel.app/projects/claw-dev)
-PM·Backend·Frontend·AI·Infra·Test **6역할 에이전트**가 한 채팅방에서 토론·합의하고, 실제 코드를 생성한 뒤 서로 리뷰하고, `node·tsc·test`로 직접 검증하고, 실패하면 스스로 수리하는 워크스페이스.
-`Multi-Agent` `Zod 스키마 검증` `검증·자가수리 루프` `Gemini→Ollama 폴백` — [Repo](https://github.com/beomseok-kim0210/claw-dev-lab)
+사건의 진실은 서버에 고정하고, 모델에는 비밀을 넘기지 않아 우회 질문에도 정답이 새지 않게 했습니다.
 
-### 🏥 [ARMI — 요양 현장을 위한 음성 헬스케어 AI](https://beomseok-portfolio.vercel.app/projects/armi)
-가장 가까운 곳에서 가장 필요한 순간에. 음성 인터페이스·실시간 UX·로봇·워치 알림을 하나의 케어 루프로 연결.
-`Voice AI` `Realtime UX` `Robot` `Watch Alert`
+`Next.js` `TypeScript` `Three.js` `Supabase` `OpenAI API`
 
-### 🦿 [행가래 — 재활 자세 추적 AI](https://beomseok-portfolio.vercel.app/projects/hangarae)
-환자들의 집으로 가는 걸음을 더 가볍고 안전하게. 18-point 골격 추적을 실시간 피드백으로 변환하는 재활 구조.
-`18-Point Tracking` `YOLOv11-M` `Redis` `Realtime Feedback`
+### [BCOS · AI 코딩 에이전트의 작업 규약](https://github.com/beomseok-kim0210/bcos)
 
-### 👗 [Wedding AI — 선택을 돕는 생성형 가상 피팅](https://beomseok-portfolio.vercel.app/projects/wedding)
-기술적으로 가능하다고 제품이 되는 것은 아니다. 3D 가상 피팅을 검증·중단하고 AI를 선택 이전 단계의 비교 도구로 재정의.
-`Generative AI` `Virtual Fitting` `3D 모델 연구(SMPL·PIFuHD·ICON·ECON)` — 🏆 생성형 AI 활용 산업융합 프로젝트 **최우수상**
+개인 · 2026.08–09 · 실험 단계
 
----
+구현하는 AI와 리뷰하는 AI를 나누고, 사람이 마지막에 승인합니다. 테스트 234개를 모두 통과한 작업도 실제 문서를 읽지 못해 리뷰에서 반려했고, 이후 실제 문서 재현을 완료 기준에 넣었습니다.
 
-## 📈 GitHub
+`TypeScript` `Codex` `Claude Code`
 
-<div align="center">
+## 팀 프로젝트
 
-![Stats](https://github-readme-stats.vercel.app/api?username=beomseok-kim0210&show_icons=true&hide_border=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=beomseok-kim0210&layout=compact&hide_border=true&theme=tokyonight)
+| 프로젝트 | 맡은 일 |
+| --- | --- |
+| [행가래](https://beomseok-portfolio.vercel.app/projects/hangarae) · 재활 자세 추적<br>SSAFY 공통 프로젝트 1위 · 6인 | 관절 21개의 3D 좌표를 게임 판정, 실시간 피드백, 3D 재생 화면으로 구현 |
+| [ARMI](https://beomseok-portfolio.vercel.app/projects/armi) · 음성 돌봄 AI<br>SSAFY 자율 프로젝트 · 6인 | 환자의 말을 5개 처리 경로로 나누는 LangGraph 분기, 환자·의료진 화면 |
+| [Wedding Dress AI](https://beomseok-portfolio.vercel.app/projects/wedding) · 드레스 착용 비교<br>생성형 AI 활용 산업 융합 최우수상 · 5인 | 3D 복원 모델 검증, 역할별 프롬프트 구조 설계 |
 
-</div>
+## 기술
 
----
-
-## 🎯 지향점
-
-음성·실시간·생성형 AI를 **사용자가 신뢰하고 체감하는 제품 경험**으로 만드는 엔지니어로 성장하는 것이 목표입니다.
-
-<div align="center">
-
-*"기술이 아니라 경험을 남긴다."*
-
-</div>
+- **AI** Python · LangGraph · RAG(BM25 + 임베딩) · LLM·이미지·영상 생성 API · PyTorch
+- **웹** TypeScript · Next.js · React · Vue · Three.js
+- **백엔드·배포** Spring Boot · Django · PostgreSQL · Docker Compose · AWS Lightsail · GitHub Actions
